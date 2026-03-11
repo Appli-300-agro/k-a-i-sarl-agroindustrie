@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "k-a-i-sarl-agroindustrie",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
